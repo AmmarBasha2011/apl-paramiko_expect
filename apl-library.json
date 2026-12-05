@@ -1,0 +1,20 @@
+{
+  "name": "paramiko_expect",
+  "package": "paramiko-expect",
+  "version": "1.0.0",
+  "title": "مكتبة paramiko_expect — مكتبة paramiko_expect للغة APL للغة APL",
+  "description": "مكتبة paramiko_expect للغة APL. كلمات عربية للغة APL تلف حزمة paramiko_expect.",
+  "entry": "paramiko_expect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "paramiko-expect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paramiko_expect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paramiko_expect"
+}
